@@ -1,0 +1,22 @@
+# Operating System
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# JetBrains
+.idea/
+
+# Python
+__pycache__/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+
+# Generated files
+*.pdf
